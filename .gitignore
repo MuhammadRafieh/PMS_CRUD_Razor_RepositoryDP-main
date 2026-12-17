@@ -1,0 +1,19 @@
+# .NET (ASP.NET Core) - Visual Studio / .NET Core
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+appsettings.Development.json
+launchSettings.json
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
